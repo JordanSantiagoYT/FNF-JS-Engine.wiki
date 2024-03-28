@@ -32,3 +32,6 @@ addDistortionEffect - Same thing as addPulseEffect, no idea what it does
 clearEffects: Removes all shaders from a specified object, if it has any.
 
 Value 1 is the same across all of these lua callbacks: They tell the game what object to add it to. You can even add these to different cameras, like the HUD!
+
+## Q: When I turn on Rendering Mode, the music isn't playing!
+## A: This is intentional. When using Rendering Mode, you have to use a video editor to edit the music in.
