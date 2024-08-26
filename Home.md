@@ -35,3 +35,8 @@ Value 1 is the same across all of these lua callbacks: They tell the game what o
 
 ## Q: When I turn on Rendering Mode, the music isn't playing!
 A: This is intentional. When using Rendering Mode, you have to use a video editor to edit the music in.
+
+## Q: "How can I add Custom Achievements/Awards?"
+A: [Copy this text and paste it in YourModFolder/data/achievements.json](https://pastebin.com/raw/3pJKDX6v) You can drop your achievement images in YourModFolder/images/achievements/, be sure to read the readme file inside it if you extracted the Mod Template zip.
+
+This is implemented in 1.33.0 and up.
