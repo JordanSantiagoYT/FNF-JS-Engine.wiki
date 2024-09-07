@@ -1,4 +1,5 @@
 Welcome to the JS Engine wiki!
+
 # Frequently Asked Questions
 ## Q: What are all the basic shaders that come with this engine?
 addGlitchEffect - Mostly used for Wavy Backgrounds. Value 1 tells the game what object to add it to. value 2 is waveSpeed, value 3 is waveFrequency, and value 4 is waveAmp
@@ -28,6 +29,8 @@ addVCREffect - A cool looking TV effect. Value 2 is the glitch factor, Value 3 t
 addPulseEffect - Don't know what it does, but it has the glitchEffect variables.
 
 addDistortionEffect - Same thing as addPulseEffect, no idea what it does
+
+addBlockedGlitchEffect - That funny glitch effect seen in Shredder/Blocked (Dave & Bambi 3.0). val2 is the glitch resolution, val3 determines time but is mostly useless, val4 is the multiplier of the glitches, and val5 determines whether or not the glitches should transform the color of the object.
 
 clearEffects: Removes all shaders from a specified object, if it has any.
 
