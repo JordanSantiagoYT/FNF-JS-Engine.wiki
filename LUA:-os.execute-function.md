@@ -1,3 +1,5 @@
+# What is that?
+
 Lua has a thing called "``os.execute``", which can make things like interact with the user's command prompt, example:
 
 ``` lua
@@ -13,7 +15,7 @@ function onCreatePost()
 	os.execute('python sample.py') --execute an pre-existing file
 	end
 ```
-
+## Examples
 This seems like just an random lua command, but it can basically make anything.
 Example of an simple message box system:
 
@@ -41,3 +43,7 @@ function onCreatePost()
 	os.execute("cd .. & cd .. & cd TESTS & message.bat Muahahaah ? 48")
 	end
 ```
+# Compatibility
+This works on basically any engine that supports lua, this includes forks of JS Engine and Psych Engine.
+
+Remember: SOME ENGINES MAY DISABLE (for some reason) THIS, SO IT IS NOT GUARANTEED!!!
