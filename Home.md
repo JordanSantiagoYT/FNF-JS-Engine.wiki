@@ -6,7 +6,7 @@ addGlitchEffect - Mostly used for Wavy Backgrounds. Value 1 tells the game what 
 
 addGlitchShader - Ditto, but the waveSpeed and waveAmp values are swapped to add cross-compatibility with Denpa mods
 
-addBloomEffect - Adds a bloom effect onto any object.
+addBloomEffect - Adds a bloom effect onto any object. Value 2 is the amount of bloom that the object should have.
 
 addInvertEffect - Inverts the colors of any object you add it to.
 
