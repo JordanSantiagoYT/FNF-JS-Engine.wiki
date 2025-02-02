@@ -14,7 +14,7 @@ addGrayscaleEffect - Adds a grayscale filter to any object.
 
 addGreyscaleEffect - Ditto, but incase anyone spells it as "Grey" instead
 
-addWiggleEffect - An effect that was first seen in Thorns. Don't know what it does yet
+addWiggleEffect - An effect that was first seen in Thorns. It just makes the object sprite scroll.
 
 add3DEffect - cool 3d effect that can be added onto an object
 
@@ -35,6 +35,9 @@ addBlockedGlitchEffect - That funny glitch effect seen in Shredder/Blocked (Dave
 clearEffects: Removes all shaders from a specified object, if it has any.
 
 Value 1 is the same across all of these lua callbacks: They tell the game what object to add it to. You can even add these to different cameras, like the HUD!
+
+### Previews
+![image](https://github.com/user-attachments/assets/04204104-fc4a-4717-8d4c-d01dd89feb5d)
 
 ## Q: When I turn on Rendering Mode, the music isn't playing!
 A: This is intentional. When using Rendering Mode, you have to use a video editor to edit the music in.
