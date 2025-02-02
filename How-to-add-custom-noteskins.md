@@ -19,7 +19,9 @@ Step 5 - Go to `Options>Visuals & UI` and see if its in the option `Note Skins`
 
 # Tips and Notes
 Tips:
+
 Ctrl+C - copy
+
 Ctrl+V - paste
 
 Notes:
