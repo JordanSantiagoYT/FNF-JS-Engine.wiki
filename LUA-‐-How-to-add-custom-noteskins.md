@@ -30,4 +30,4 @@ If you are adding more than one custom noteskin, separate the noteskins by hitti
 
 
 
-_This was written in **v1.42.0**, if something has been changed, please remind @StinkTheStinker or @JordanSantiagoYT so this page can be updated._
+_This was written in **v1.42.0**, if something has been changed, which messes the tutorial up, please remind @StinkTheStinker or @JordanSantiagoYT so this page can be updated._
