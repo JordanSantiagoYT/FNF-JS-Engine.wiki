@@ -15,7 +15,7 @@ Step 3 - Make a txt file named "list".
 Step 4 - Type in the name after `NOTE_assets-`.
 
 Step 5 - Go to `Options>Visuals & UI` and see if its in the option `Note Skins`
-- If its not in that option, and you do not understand why, check for any steps you have missed, if you still cant figure it out, go [here](https://youtu.be/0FmMCxa-V0k).
+- If its not in that option, and you do not understand why, check for any steps you have missed, if you still cant figure it out, re-read the steps you followed.
 
 # Tips and Notes
 Tips:
