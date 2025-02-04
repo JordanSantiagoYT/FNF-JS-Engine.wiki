@@ -24,7 +24,7 @@ addScanlineEffect - Adds a scanline effect onto an object. Mostly used with addV
 
 addGrainEffect - Adds some noise to any object(?). Value 2 tells how big the grains should be, value 3 is unknown, and value 4 is lockAlpha.
 
-addVCREffect - A cool looking TV effect. Value 2 is the glitch factor, Value 3 tells if there should be a distortion to the object, value 4 is perspectiveOn, and value 5 is vignetteMoving. I don't quite know what these values do, like addGrainEffect
+addVCREffect - A cool looking TV effect. Value 2 is the glitch factor, Value 3 tells if there should be a distortion to the object, value 4 is perspectiveOn, and value 5 is vignetteMoving. I don't quite know what these values do, like addGrainEffect. This effect is HIGHLY recommended to use on a camera.
 
 addPulseEffect - Don't know what it does, but it has the glitchEffect variables.
 
