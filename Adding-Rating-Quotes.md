@@ -1,3 +1,9 @@
+# Introduction
+
+How to add Rating Quotes in JS Engine
+
+# Tutorial
+
 To add additional Rating Quotes, follow these steps:
 
 In your mod, access the data folder and create a folder called `ratingQuotes`.
@@ -33,6 +39,8 @@ Here's an example of custom Rating Quotes:
 ![image](https://github.com/JordanSantiagoYT/FNF-PsychEngine-NoBotplayLag/assets/61796448/350f6f30-c9a6-4794-89ca-b201dac4b1df)
 
 If you followed all the steps correctly, you should see your new rating quotes as an option in JSE!
+
+# Misc.
 
 In case you mess up and accidentally delete a required file, or you delete the entire folder thinking it isn't needed, here's a clean copy of ratingQuotes so you don't have to reinstall the engine!
 [ratingQuotes](https://github.com/user-attachments/files/16075317/ratingQuotes.zip)
