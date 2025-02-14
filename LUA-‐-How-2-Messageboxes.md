@@ -1,5 +1,7 @@
-# LUA: How 2 Messageboxes
+# Introduction
 This may seem like nonsense, but one of its most important uses is debugging code and "breaking the fourth wall" using simple tools.
+
+# Tutorial
 
 You can, for example, _make a script using an event where when the **player dies, a message mocking him appears.**_
 
