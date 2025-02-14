@@ -1,3 +1,11 @@
+# Introduction
+
+This is how to add custom ratings into JS Engine.
+
+**This only supports 1.36.0+**
+
+# Tutorial
+
 To add additional Rating Sets, follow these steps:
 
 Inside YourMod/images, create a new folder called `ratings`.
@@ -29,7 +37,7 @@ After that, open JS Engine, and if you performed all the steps correctly (and ar
 ![image](https://github.com/user-attachments/assets/0ad38a68-e3bf-4533-8a1d-f3c07afe7278)
 
 
-# Optional
+## Optional things
 
 You can also add 3 additional files for further customization:
 
