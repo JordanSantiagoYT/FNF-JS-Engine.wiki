@@ -1,11 +1,17 @@
-# What is that?
+# Introduction
 
-Lua has a thing called "``os.execute``", which can make things like interact with the user's command prompt, example:
+Lua's "`os.execute`"function can make things interact with the user's command prompt. Which can sometimes be usefull.
+
+
+## Examples
+This seems like just an random lua command, but it can basically make anything.
+
+Normal example:
 
 ``` lua
 function onCreatePost()
 	os.execute('echo Wait... & echo Takes around 12 seconds. & pip install pywin32 & pip install ctypes & pip install time & pip install math')
-	end
+end
 ```
 
 Example of Python code using "``os.execute``"
@@ -13,10 +19,8 @@ Example of Python code using "``os.execute``"
 ``` lua
 function onCreatePost()
 	os.execute('python sample.py') --execute an pre-existing file
-	end
+end
 ```
-## Examples
-This seems like just an random lua command, but it can basically make anything.
 Example of an simple message box system:
 
 **mesage.bat** (./TESTS)
@@ -41,7 +45,7 @@ echo DEBUG: Message: %1, Title: %2.
 ``` lua
 function onCreatePost()
 	os.execute("cd .. & cd .. & cd TESTS & message.bat Muahahaah ? 48")
-	end
+end
 ```
 # Compatibility
 This works on basically any engine that supports lua, this includes forks of JS Engine and Psych Engine.
