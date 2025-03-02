@@ -40,8 +40,7 @@ function onCreatePost()
      notifMessage = 'Nope! Fuck you!'
      -- change the notifTitle and notifMessage if you want to, it has to be in a string format, or it will not work.
      if botplay then
-          triggerEvent('Windows notification', notifTitle, notifMessage)
-          setPropertyFromClass('ClientPrefs', 'botplay', false)
+          runTimer('check thingy', 0.05)
      end
 end
 
@@ -52,7 +51,7 @@ end
 function onTimerCompleted(tag)
      if tag == 'check thingy' then
           if botplay then
-               triggerEvent('Windows Notification', notifTitle, notifMessage)
+               triggerEvent('Windows notification', notifTitle, notifMessage)
                setPropertyFromClass('ClientPrefs', 'botplay', false)
           end  
      end
