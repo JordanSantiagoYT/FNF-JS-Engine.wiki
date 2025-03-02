@@ -9,8 +9,8 @@ The ways to make a Windows notification happen is to use an event or a lua line.
 
 Here are the ways on how to make one happen:
 
-- _Chart Editor Event (Windows Notification Event)_
-- `triggerEvent('Windows Notification', 'title', 'info/message')`
+- _Chart Editor Event (Windows notification Event)_
+- `triggerEvent('Windows notification', 'title', 'info/message')`
 - `runHaxeCode([[sendWindowsNotification('title', 'info/message');]])`
 
 Explainable things, title is the title, info/message is the text you want it to talk about.
