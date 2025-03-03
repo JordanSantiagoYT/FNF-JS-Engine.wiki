@@ -1,6 +1,12 @@
-Welcome to the JS Engine wiki!
+<p align="center">
 
-# Frequently Asked Questions
+<img src="https://github.com/user-attachments/assets/3936baa6-f7a7-4aa8-9f99-386571026050" width="150" border="0">
+
+<p align="center">
+<b>Welcom to the JS Engine wiki!<b>
+<p align="left">
+
+# FAQ
 ## Q: What are all the basic shaders that come with this engine?
 addGlitchEffect - Mostly used for Wavy Backgrounds. Value 1 tells the game what object to add it to. value 2 is waveSpeed, value 3 is waveFrequency, and value 4 is waveAmp
 
@@ -36,7 +42,7 @@ clearEffects: Removes all shaders from a specified object, if it has any.
 
 Value 1 is the same across all of these lua callbacks: They tell the game what object to add it to. You can even add these to different cameras, like the HUD!
 
-### Previews
+### Demo's
 ![image](https://github.com/user-attachments/assets/04204104-fc4a-4717-8d4c-d01dd89feb5d)
 
 ## Q: When I turn on Rendering Mode, the music isn't playing!
@@ -44,5 +50,5 @@ A: This is intentional. When using Rendering Mode, you have to use a video edito
 
 ## Q: "How can I add Custom Achievements/Awards?"
 A: [Copy this text and paste it in YourModFolder/data/achievements.json](https://pastebin.com/raw/3pJKDX6v) You can drop your achievement images in YourModFolder/images/achievements/, be sure to read the readme file inside it if you extracted the Mod Template zip.
-
-This is implemented in 1.33.0 and up.
+> [!NOTE]
+> The Custom LUA Achievement System is implemented in 1.33.0 and up.
