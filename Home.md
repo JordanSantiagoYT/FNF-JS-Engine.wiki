@@ -20,7 +20,7 @@ addGrayscaleEffect - Adds a grayscale filter to any object.
 
 addGreyscaleEffect - Ditto, but incase anyone spells it as "Grey" instead
 
-addWiggleEffect - An effect that was first seen in Thorns. It just makes the object sprite scroll.
+addWiggleEffect - An effect that was first seen in Thorns. Value 2 tells the game which wiggle type to use (Dreamy, Wavy, Horizontal, Vertical, Flag, Both). Values 3, 4, and 5 work exactly like they would if you used addGlitchEffect instead, and values 6 and 7 (DON'T YOU DARE SAY IT) determikne the vertical and horizontal intensity of the effect.
 
 add3DEffect - cool 3d effect that can be added onto an object
 
