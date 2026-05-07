@@ -3,7 +3,9 @@ Hello! Because I've seen several people ask me how the options work, or what the
 # Note Colors
 Self-explanatory. You can customize the colors of each individual note in 3 parts: the fill, the outline, and the glow.
 Pressing R will reset the color of the currently selected part to default. Holding SHIFT while pressing it will reset the entire note.
+
 You can press CTRL to change the color of the Pixel Notes.
+
 If you're using the Quant-Based note color style, you can customize the colors of each quantization beat up to 1/6144!
 
 # Controls
