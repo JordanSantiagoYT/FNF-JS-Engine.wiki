@@ -36,7 +36,7 @@ addPulseEffect - Don't know what it does, but it has the glitchEffect variables.
 
 addDistortionEffect - Same thing as addPulseEffect, no idea what it does
 
-addBlockedGlitchEffect - That funny glitch effect seen in Shredder/Blocked (Dave & Bambi 3.0). val2 is the glitch resolution, val3 determines time but is mostly useless, val4 is the multiplier of the glitches, and val5 determines whether or not the glitches should transform the color of the object. This doesn't work well on low-end devices.
+addBlockedGlitchEffect - That funny glitch effect seen in Shredder/Blocked (Dave & Bambi 3.0). This doesn't work well on low-end devices, and even may crash sometimes in some versions.
 
 clearEffects: Removes all shaders from a specified object, if it has any.
 
